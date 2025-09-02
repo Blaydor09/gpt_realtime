@@ -1,0 +1,14 @@
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+body { margin: 0; background: #0b0c10; color: #e6edf3; }
+.wrapper { max-width: 880px; margin: 32px auto; padding: 0 16px; }
+h1 { margin: 0 0 16px; }
+.card { background: #11151a; border: 1px solid #2a2f36; border-radius: 14px; padding: 16px; margin: 16px 0; }
+.row { display: flex; gap: 8px; align-items: center; margin: 8px 0; flex-wrap: wrap; }
+input { padding: 8px 10px; border: 1px solid #2a2f36; border-radius: 8px; background: #0b0c10; color: #e6edf3; }
+button { padding: 8px 12px; border-radius: 10px; border: 1px solid #2a2f36; background: #192028; color: #e6edf3; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+progress { width: 200px; height: 12px; }
+pre { white-space: pre-wrap; background: #0b0c10; border: 1px solid #2a2f36; padding: 10px; border-radius: 8px; max-height: 260px; overflow: auto; }
+.pill { padding: 4px 8px; border-radius: 999px; border: 1px solid #2a2f36; background: #0f141a; }
+label { opacity: 0.8; }
+audio { width: 100%; }

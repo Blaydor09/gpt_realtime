@@ -1,0 +1,44 @@
+# — Python —
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+*.envrc
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Herramientas de test / cache
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Variables de entorno (¡no subir llaves!)
+.env
+.env.*
+!.env.example
+
+# Editores/IDEs
+.vscode/
+.idea/
+*.swp
+
+# SO
+.DS_Store
+Thumbs.db

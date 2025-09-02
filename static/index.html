@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Realtime Client (Demo)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="/static/styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Realtime Client</h1>
+
+    <section class="card">
+      <div class="row">
+        <label>Token (dev)</label>
+        <input id="token" placeholder="devtoken" value="devtoken" />
+      </div>
+      <div class="row">
+        <button id="btnConnect">Conectar</button>
+        <button id="btnDisconnect" disabled>Desconectar</button>
+        <span id="status" class="pill">desconectado</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Audio</h2>
+      <div class="row">
+        <button id="btnRec" disabled>Grabar</button>
+        <button id="btnStop" disabled>Detener</button>
+        <button id="btnCommit" disabled>Commit</button>
+        <button id="btnInterrupt" disabled>Interrumpir</button>
+      </div>
+      <div class="row">
+        <label>VU</label>
+        <progress id="vu" max="1" value="0"></progress>
+      </div>
+      <div class="row">
+        <label>Salida</label>
+        <audio id="player" controls></audio>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Texto</h2>
+      <div class="row">
+        <input id="prompt" placeholder="Escribe un mensaje..." />
+        <button id="btnSend" disabled>Enviar</button>
+      </div>
+      <pre id="textOut"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Eventos</h2>
+      <pre id="log"></pre>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
